@@ -214,3 +214,8 @@ app.listen(3000, () => {
 
 Mapa mental dos estudos feitos até o presente momento
 [https://whimsical.com/git-R1qE3VeAtc7PQXKS42kR1t](https://whimsical.com/node-js-UmSbjxgy7QpUDFD74WVenS)https://whimsical.com/node-js-UmSbjxgy7QpUDFD74WVenS
+
+## Reinstalar dependências dos exemplos
+
+Em cada pasta com `package-lock.json`, rode `npm ci` antes de iniciar o exemplo.
+Por exemplo, a partir da raiz, execute `npm ci --prefix abstracao_input`.
