@@ -26,4 +26,5 @@ jobs:
       - name: Check JavaScript syntax
         run: git ls-files -z '*.js' '*.mjs' | xargs -0 -n 1 node --check
       - run: npm ci --prefix modulos/pratica_com_args --ignore-scripts
+      - run: npm ci --prefix abstracao_input --ignore-scripts
       - run: node --test
